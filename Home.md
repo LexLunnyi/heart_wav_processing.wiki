@@ -1,5 +1,6 @@
-This application is intended for heart sound processing.
+This application is intended for heart sounds processing.
 
-It accomplishes next stages:
-1) Detects beginnings of S1 and S2 sounds.
-2) Determinate base parameters of heart sound.
+It accomplishes the next stages:
+1) Detection of begin and end of S1 and S2 sounds.
+2) Determination of base parameters of the heart's sound.
+3) Heart sound classification and diseases detection.
