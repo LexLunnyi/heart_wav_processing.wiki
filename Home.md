@@ -6,7 +6,7 @@ It accomplishes the next stages:
 3) Heart sound classification and diseases detection.
 
 
-#Detection of begin and end of S1 and S2 sounds.
+# Detection of begin and end of S1 and S2 sounds.
 
 This stage also includes some steps:
 1) Finding and preparing test records.
