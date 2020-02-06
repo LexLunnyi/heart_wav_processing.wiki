@@ -26,6 +26,7 @@ Now we have records, fitted to MatLab processing. Develop small pieces of code, 
 * mark up the samples between two points as belonging to Sx tone.
 
 As a result, for all records we will have a table with two columns: SIGNAL and MANUAL (where the second one has value 1 if the sample belongs to Sx tone else it has value 0). And it looks like:
+
 ![Example](https://user-images.githubusercontent.com/13947239/73942800-bb55a000-4900-11ea-932f-6907618ab63c.png)
 
 [PhysioNet]: https://physionet.org/content/challenge-2016/1.0.0/#files
