@@ -9,11 +9,15 @@ It accomplishes the next stages:
 # Detection of begin and end of S1 and S2 sounds
 
 This stage also includes some steps:
-1) Finding and preparing test records.
-2) Markup records for S1 and S2 intervals.
-3) A transition from the time domain to the frequency domain.
-4) Feature extraction.
+1) [Finding and preparing test records].
+3) A transition from the time domain to the frequency domain
+4) Feature extraction
+5) Detection with a custom algorithm
+6) Detection with ML
 
 # Determination of base parameters of the heart's sound
+
+
+[Finding and preparing test records]: https://github.com/LexLunnyi/heart_wav_processing/wiki/Preparing-test-records
 
 # Heart sound classification and diseases detection
