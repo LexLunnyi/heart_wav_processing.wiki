@@ -5,7 +5,7 @@ Content:
 
 # Data source
 
-As the data source, we will use a database of heart records, which are got from PhysioNet[challenge-2016]
+As the data source, we will use a database of heart records, which are got from [PhysioNet]
 
 
 
@@ -13,4 +13,4 @@ As the data source, we will use a database of heart records, which are got from 
 # Mark up the records
 
 
-[challenge-2016][https://physionet.org/content/challenge-2016/1.0.0/#files]
+[PhysioNet]: https://physionet.org/content/challenge-2016/1.0.0/#files
