@@ -1,3 +1,5 @@
+The main goal in this step is to get the marked-up records, which allow us to evaluate the accuracy of detection S1 and S2 tones.
+
 Content:
 1. [Data source](#Data-source)
 2. [Records preparing](#Records-preparing)
@@ -5,11 +7,12 @@ Content:
 
 # Data source
 
-As the data source, we will use a database of heart records, which are got from [PhysioNet]
-
-
+As the data source, we will use a database of heart records, which are got from [PhysioNet]. It contains records collected from a variety of clinical or nonclinical (such as in-home visits) environments. The training set consists of five databases (A through E) containing a total of 3,126 heart sound recordings, lasting from 5 seconds to just over 120 seconds. The heart sound recordings were divided into two types: normal and abnormal heart sound recordings. The normal recordings were from healthy subjects and the abnormal ones were from patients with a confirmed cardiac diagnosis. The patients suffer from a variety of illnesses (which we do not provide on a case-by-case basis), but typically they are heart valve defects and coronary artery disease patients. Heart valve defects include mitral valve prolapse, mitral regurgitation, aortic stenosis and valvular surgery. All the recordings from the patients were generally labeled as abnormal.
 
 # Records preparing
+
+Our main goal in this step is to prepare records for the markup process. As the mentioned process will be done by using MatLab we have to export records from WAV-files to files with the ".mat" extension (the binary data container format that the MATLAB program uses).
+
 # Mark up the records
 
 
