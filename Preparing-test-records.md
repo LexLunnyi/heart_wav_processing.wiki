@@ -7,6 +7,8 @@ Content:
 
 # Data source
 
+http://www.peterjbentley.com/heartchallenge/
+
 As the data source, we will use a database of heart records, which are got from [PhysioNet]. It contains records collected from a variety of clinical or nonclinical (such as in-home visits) environments. The training set consists of five databases (A through E) containing a total of 3,126 heart sound recordings, lasting from 5 seconds to just over 120 seconds. The heart sound recordings were divided into two types: normal and abnormal heart sound recordings. The normal recordings were from healthy subjects and the abnormal ones were from patients with a confirmed cardiac diagnosis. The patients suffer from a variety of illnesses (which we do not provide on a case-by-case basis), but typically they are heart valve defects and coronary artery disease patients. Heart valve defects include mitral valve prolapse, mitral regurgitation, aortic stenosis and valvular surgery. All the recordings from the patients were generally labeled as abnormal.
 
 # Records preparing
