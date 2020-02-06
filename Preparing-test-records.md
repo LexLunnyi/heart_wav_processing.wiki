@@ -19,5 +19,11 @@ Because for output format was chosen CSV (simple and very common) and all furthe
 
 # Mark up the records
 
+Now we have records, fitted to MatLab processing. Develop small pieces of code, which allow making markup:
+* plot the graph;
+* add a callback for key pressing;
+* in the callback wait for two mouse click (one for begin of Sx tone and one for its end);
+* mark up samples between two points as belonging to Sx tone.
+
 
 [PhysioNet]: https://physionet.org/content/challenge-2016/1.0.0/#files
