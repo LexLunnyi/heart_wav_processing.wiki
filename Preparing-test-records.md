@@ -12,6 +12,10 @@ As the data source, we will use a database of heart records, which are got from 
 # Records preparing
 
 Our main goal in this step is to prepare records for the markup process. As the mentioned process will be done by using MatLab we have to export records from WAV-files to files with the ".mat" extension (the binary data container format that the MATLAB program uses).
+Because for output format was chosen CSV (simple and very common) and all further processing will store results to files in this format, implement next steps:
+* reading WAV-files, extract plain sample values;
+* store these values to CSV-files with the according to names;
+* load it using MatLab, convert to files with the ".mat" extension.
 
 # Mark up the records
 
