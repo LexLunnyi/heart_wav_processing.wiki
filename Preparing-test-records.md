@@ -38,6 +38,9 @@ As a result, for all records we will have a table with two columns: SIGNAL and M
 
 ![Example](https://user-images.githubusercontent.com/13947239/73942800-bb55a000-4900-11ea-932f-6907618ab63c.png)
 
+The archive with marked-up records [can be found here].
+
 [PhysioNet]: https://physionet.org/content/challenge-2016/1.0.0/#files
 [the callback]: https://github.com/LexLunnyi/heart_wav_processing/blob/S1_S2_parameters/mats/plotPCGCallback.m
 [Classifying Heart Sounds Challenge]: http://www.peterjbentley.com/heartchallenge/
+[can be found here]: https://drive.google.com/drive/folders/1UP8Twftj87HFn5_DiLef9QrS1FSqBDSb?usp=sharing
