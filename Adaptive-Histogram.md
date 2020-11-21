@@ -1,0 +1,1 @@
+This histogram is intended for full record with an accumulation during the record. In other words, it doesn't need to iterate through the full record to collect beans and calculate the threshold. The values add to the histogram and the threshold being updated after each new portion of the signal. It allows using histogram "online", at the time of making auscultation.
