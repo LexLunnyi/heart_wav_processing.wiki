@@ -1,3 +1,5 @@
+[Adaptive Histogram]: https://github.com/LexLunnyi/heart_wav_processing/wiki/Adaptive-Histogram
+
 Content:
 1. [Window segmentation](#Window-segmentation)
 2. [Segmentation by Mean and SD](#Segmentation-by-Mean-and-SD)
@@ -16,5 +18,5 @@ Content:
 
 # Segmentation by Histogram
 
-
+It uses [Adaptive Histogram]
 
