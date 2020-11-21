@@ -1,3 +1,6 @@
+[Finding and preparing test records]: https://github.com/LexLunnyi/heart_wav_processing/wiki/Preparing-test-records
+[Frame Segmentation]: https://github.com/LexLunnyi/heart_wav_processing/wiki/Frame-Segmentation
+
 This application is intended for heart sounds processing.
 
 It accomplishes the next stages:
@@ -10,14 +13,15 @@ It accomplishes the next stages:
 
 This stage also includes some steps:
 1) [Finding and preparing test records].
-3) A transition from the time domain to the frequency domain
+2) A transition from the time domain to the frequency domain
+3) [Frame Segmentation]
 4) Feature extraction
 5) Detection with a custom algorithm
 6) Detection with ML
 
 # Determination of base parameters of the heart's sound
 
-
-[Finding and preparing test records]: https://github.com/LexLunnyi/heart_wav_processing/wiki/Preparing-test-records
-
 # Heart sound classification and diseases detection
+
+
+
